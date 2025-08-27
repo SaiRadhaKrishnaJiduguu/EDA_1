@@ -1,0 +1,47 @@
+Tags are extracted from the free text fields (CUSTOMER_VERBATIM and CORRECTION_VERBATIM).
+==================================================
+
+STEERING WHEEL REPAIRS - ANALYSIS SUMMARY
+==================================================
+
+1. OVERALL STATISTICS
+--------------------
+Total Repairs Analyzed: 176
+
+2. COMPONENT BREAKDOWN
+--------------------
+Primary Issues by Component:
+* STEERING_WHEEL: 99 cases (56.2%)
+* HEATING_SYSTEM: 28 cases (15.9%)
+* TRIM: 28 cases (15.9%)
+* CONTROLS: 14 cases (8.0%)
+* AIRBAG: 7 cases (4.0%)
+
+3. ISSUE PATTERNS
+--------------------
+Major Types of Problems:
+* PHYSICAL_DAMAGE: 27 cases (15.3%)
+* COSMETIC: 22 cases (12.5%)
+* ELECTRICAL: 17 cases (9.7%)
+* FUNCTIONALITY: 8 cases (4.5%)
+* HEATING_ISSUE: 2 cases (1.1%)
+
+4. FAILURE CONDITIONS
+--------------------
+How Issues Manifest:
+* INTERMITTENT: 4 cases (2.3%)
+* COMPLETE_FAILURE: 1 cases (0.6%)
+* PROGRESSIVE: 1 cases (0.6%)
+
+5. KEY FINDINGS
+--------------------
+* Primary Component Issue: STEERING_WHEEL (99 cases)
+* Most Common Problem Type: PHYSICAL_DAMAGE (27 cases)
+
+6. RECOMMENDATIONS
+--------------------
+Based on the analysis:
+* Focus on steering_wheel quality and durability
+* Address physical_damage issues as priority
+* Implement enhanced quality control measures
+* Review material specifications and assembly procedures

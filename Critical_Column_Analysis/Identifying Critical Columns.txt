@@ -1,0 +1,56 @@
+
+
+1. CUSTOMER_VERBATIM
+   -   Reason  : Direct customer feedback about issues
+   -   Stakeholder Value  : 
+       Helps identify common customer complaints
+       Provides qualitative insights into problems
+       Useful for improving customer satisfaction
+       Helps in understanding real-world usage issues
+
+2.   REPAIR_DATE & REPAIR_AGE  
+   -   Reason  : Temporal analysis of repair patterns
+   -   Stakeholder Value  :
+       Identifies peak repair periods
+       Helps in warranty planning
+       Shows product lifecycle issues
+       Aids in predicting service demand
+
+3.   TOTALCOST & LBRCOST  
+   -   Reason  : Financial impact assessment
+   -   Stakeholder Value  :
+       Direct impact on business financials
+       Helps in budget planning
+       Identifies costly repair patterns
+       Useful for warranty cost projections
+
+4.   PLATFORM & BODY_STYLE  
+   -   Reason  : Product category analysis
+   -   Stakeholder Value  :
+       Identifies problematic vehicle platforms
+       Helps focus engineering efforts
+       Guides design improvements
+       Supports product development decisions
+
+5.   CAUSAL_PART_NM  
+   -   Reason  : Component-level analysis
+   -   Stakeholder Value  :
+       Identifies frequently failing parts
+       Guides quality improvement efforts
+       Helps in inventory management
+       Supports supplier quality management
+
+These columns are critical because they provide:
+1. Customer Experience Insights
+2. Time-based Analysis Capabilities
+3. Financial Impact Understanding
+4. Product Category Performance Metrics
+5. Component-level Quality Indicators
+
+This selection supports:
+- Quality Management Teams
+- Financial Planning
+- Engineering/R&D
+- Customer Service
+- Supply Chain Management
+
